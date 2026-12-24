@@ -1,20 +1,17 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+Simple 4-bit combinational ALU calculator. Inputs `a` (`ui_in[3:0]`) and `b` (`ui_in[7:4]`) are processed based on the 2-bit opcode `op` (`uio_in[1:0]`):
+- `00`: addition (`a + b`)
+- `01`: subtraction (`a - b`)
+- `10`: multiplication (`a * b`)
+- `11`: left shift (`a << 1`)
+
+The 8-bit result is driven onto `uo_out[7:0]`.
 
 ## How to test
 
-Explain how to use your project
+Set `ui_in[3:0]` to operand A, `ui_in[7:4]` to operand B, and `uio_in[1:0]` to the desired operation code. Read the result from `uo_out[7:0]`.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Switches or logic analyzer on inputs, LEDs on outputs.
